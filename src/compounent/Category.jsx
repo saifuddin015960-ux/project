@@ -4,20 +4,20 @@ import { AiOutlineArrowRight } from "react-icons/ai";
 const Category = () => {
   return (
     <>
-      <div className="flex gap-[970px] ml-40 mt-12">
+      <div className="flex  mt-7   justify-between ">
         <div className=" text-[22px] font-bold">
           <h1>Shop by Category</h1>
         </div>
         <div className="text-[#F97316] flex items-center gap-1 hover:text-[#c45709] ">
-          <p>View All</p>
+          <p className="justify-between  flex">View All</p>
           <AiOutlineArrowRight />
         </div>
       </div>
-      <div className="flex">
-        <div className=" ml-40   bg-[#f7f6f3] hover:bg-[#F97316] overflow-hidden w-36 h-32 rounded-bl-2xl rounded-br-2xl shadow-lg mt-6  rounded-tr-2xl rounded-tl-2xl">
-          <div className=" hover:scale-105 ">
+      <div className="flex gap-40 mx-auto  ">
+        <div className="   bg-[#f7f6f3] hover:bg-[#F97316] overflow-hidden w-36 h-32 rounded-bl-2xl rounded-br-2xl shadow-lg mt-6  rounded-tr-2xl rounded-tl-2xl">
+          <div className=" hover:scale-105  ">
             <img
-              className="w-36 h-20 object-cover rounded-tr-2xl rounded-tl-2xl overflow-hidden "
+              className=" object-cover rounded-tr-2xl rounded-tl-2xl overflow-hidden  w-full  h-[11vh] "
               src="retro2.webp"
               alt=""
             />
@@ -27,10 +27,10 @@ const Category = () => {
           </div>
         </div>
 
-        <div className=" ml-40  bg-[#f7f6f3] hover:bg-[#F97316] overflow-hidden  w-36 h-32 rounded-bl-2xl rounded-br-2xl shadow-lg mt-6  rounded-tr-2xl rounded-tl-2xl relative right-32 ">
+        <div className="  bg-[#f7f6f3] hover:bg-[#F97316] overflow-hidden  w-36 h-32 rounded-bl-2xl rounded-br-2xl shadow-lg mt-6  rounded-tr-2xl rounded-tl-2xl relative right-32 ">
           <div className="hover:scale-105 ">
             <img
-              className="w-36 h-20 object-cover rounded-tr-2xl rounded-tl-2xl  "
+              className=" w-full  h-[11vh] object-cover rounded-tr-2xl rounded-tl-2xl  "
               src="ret2.webp"
               alt=""
             />

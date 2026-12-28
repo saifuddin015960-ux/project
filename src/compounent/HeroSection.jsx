@@ -25,7 +25,7 @@ const HeroSection = () => {
           </div>
         </div>
 
-        <div className="flex gap-2">
+        <div className="flex gap-2  md:flex-row flex-col">
           <div className=" flex items-center  text-[#F97316]">
             <MdOutlineShield size={30} />
           </div>
@@ -35,7 +35,7 @@ const HeroSection = () => {
           </div>
         </div>
 
-        <div className="flex gap-2">
+        <div className="flex gap-2 md:flex-row flex-col">
           <div className=" flex items-center  text-[#F97316]">
             <CiHeadphones size={30} />
           </div>
@@ -45,7 +45,7 @@ const HeroSection = () => {
           </div>
         </div>
 
-        <div className="flex gap-2">
+        <div className="flex gap-2 md:flex-row flex-col">
           <div className=" flex items-center  text-[#F97316]">
             <LuLeaf size={30} />
           </div>

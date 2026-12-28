@@ -9,7 +9,7 @@ const App = () => {
   
   return (
     <>
-      <div className=" bg-[#F7F3E9] ">
+      <div className=" bg-[#F7F3E9] overflow-hidden ">
         <Navbar />
         <HeroSection />
         <Category />

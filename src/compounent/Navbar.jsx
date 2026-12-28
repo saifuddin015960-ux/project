@@ -5,7 +5,7 @@ import { IoMdHeartEmpty } from "react-icons/io";
 import { LuShoppingCart, LuUser } from "react-icons/lu";
 import { MdOutlineKeyboardArrowDown } from "react-icons/md";
 import { RxCross2 } from "react-icons/rx";
-
+import { FaRegMoon } from "react-icons/fa6";
 const Navbar = () => { 
   const[data, setdata] = useState(true)
   const[dark, darkdata]=useState(true)
@@ -36,12 +36,12 @@ const Navbar = () => {
             </div>
           </div>
 
-          <div className="flex items-center">
-            <div className="flex gap-5 items-center text-[#4B5563] ">
-              <div className=" hover:bg-white hidden sm:block  py-[6px] px-[6px] rounded-full">
+          <div className="flex items-center gap-8">
+            <div className="flex  items-center ">
+              <div className={`hover:bg-white hidden sm:block  py-[6px] px-[6px] rounded-full ${dark ? " text-[#4B5563]" : "text-white" }`}>
                 <IoMdHeartEmpty size={23} />
               </div>
-              <div className=" hover:bg-white  py-[6px] px-[6px] rounded-full">
+              <div className={` hover:bg-white  py-[6px] px-[6px] rounded-full ${dark ? "text-[#4B5563" : "text-white"} `}>
                 <LuShoppingCart size={23} />
               </div>
             </div>
@@ -49,13 +49,14 @@ const Navbar = () => {
               <LuUser />
               <p className="hidden sm:block">login</p>
             </div>
+             <div onClick={() => darkdata(!dark)} className="hidden sm:block">
+             <FaRegMoon size={26} />
+
+            </div>
             <button className="mr-3" onClick={() => setdata(!data)}>
                {data ? <CiMenuBurger size={30} className="md:hidden" /> : <RxCross2 size={30} />}
             </button>
-             <div onClick={() => darkdata(!dark)} className="className= items-center flex gap-3 m-8 bg-[#f97b20] px-3 py-[5px] justify-center text-white font-bold rounded-full hover:bg-[#EA580C]">
-              <LuUser />
-              <p className="hidden sm:block">locgin</p>
-            </div>
+            
           </div>
           
           
