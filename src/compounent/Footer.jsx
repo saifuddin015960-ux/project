@@ -14,7 +14,7 @@ const Footer = () => {
       <div className=" bg-[#111827]  flex mt-12 p-14 text-white gap-11">
           <div className=" ">
             <div className="flex ">
-              <div className="w-32  ml-28">
+              <div className="w-32 ">
                 <img src="Retro.png" alt="" />
               </div>
 
@@ -26,12 +26,12 @@ const Footer = () => {
               </div>
             </div>
 
-            <div className="ml-28 mt-5 text-[#f1f0ec]">
+            <div className=" mt-5 text-[#f1f0ec]">
               Canada's trusted source for premium spa and <br /> pool supplies.
               Quality products, expert advice, <br /> and fast delivery across
               Ontario.
             </div>
-            <div className="flex gap-6 ml-28 mt-9 ">
+            <div className="flex gap-6 mt-9 ">
               <div className=" bg-slate-500 px-2 py-2 rounded-full hover:bg-green-900">
                 <SlSocialFacebook size={21} />
               </div>
@@ -47,8 +47,9 @@ const Footer = () => {
               </div>
             </div>
           </div>
+          
 
-          <div className="flex gap-40  mt-8">
+          <div className="flex gap-40  mt-8  ">
             <div className=" text-[#e6e5e0] ">
               <h1 className="font-bold text-white relative -top-4 text-[16px] ">Quick Links</h1>
               <p>Products</p>
@@ -79,7 +80,7 @@ const Footer = () => {
             </div>
           
           </div>
-        <hr />
+
         </div> 
     </>
   )

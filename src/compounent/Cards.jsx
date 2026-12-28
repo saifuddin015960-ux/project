@@ -15,7 +15,7 @@ const Cards = () => {
         </div>
       </div>
 
-      <div className="flex justify-around  sm:grid grid-cols-2  block">
+      <div className="flex justify-around ">
         <div className="  grid grid-cols-4  mt-5 gap-20 ">
           <div className="bg-[#FBF8F4] shadow-[0_8px_18px_rgba(0,0,0,0.18)] overflow-hidden  rounded-tl-[8px] rounded-tr-[8px]  rounded-bl-[8px] rounded-br-[8px] h-[48vh] w-72 ">
             <div className="hover:scale-105">
