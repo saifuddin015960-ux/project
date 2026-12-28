@@ -8,6 +8,7 @@ import { RxCross2 } from "react-icons/rx";
 
 const Navbar = () => { 
   const[data, setdata] = useState(true)
+  const[dark, darkdata]=useState(true)
   return (
     <>
       <div className="bg-[#2C7A7B] text-center text-white text-sm font-bold h-7 py-1">
@@ -16,7 +17,7 @@ const Navbar = () => {
         </p>
       </div>
 
-      <div className="bg-[#F7F3E9] w-full px-5 md:w-[82%] mx-auto z-10  ">
+      <div onClick={() => darkdata(!darkdata)} className={` w-full px-5 md:w-[82%] mx-auto z-10  ${data ? " bg-[#F7F3E9]" : "bg-gray-600" } `}>
         <div className="flex cursor-pointer justify-between items-center ">
           <div className="">
             <img className="w-16 md:w-24" src="/Retro.png" alt="" />
@@ -44,14 +45,20 @@ const Navbar = () => {
                 <LuShoppingCart size={23} />
               </div>
             </div>
-            <div className="className= items-center flex gap-3 m-8 bg-[#f97b20] px-3 py-[5px] justify-center text-white font-bold rounded-full hover:bg-[#EA580C]">
+            <div className="className= items-center flex  bg-[#f97b20] px-3 py-[5px] justify-center text-white font-bold rounded-full hover:bg-[#EA580C]">
               <LuUser />
               <p className="hidden sm:block">login</p>
             </div>
             <button className="mr-3" onClick={() => setdata(!data)}>
                {data ? <CiMenuBurger size={30} className="md:hidden" /> : <RxCross2 size={30} />}
             </button>
+             <div className="className= items-center flex gap-3 m-8 bg-[#f97b20] px-3 py-[5px] justify-center text-white font-bold rounded-full hover:bg-[#EA580C]">
+              <LuUser />
+              <p className="hidden sm:block">login</p>
+            </div>
           </div>
+          
+          
         </div>
 
         <div className=" bg-[#2C7A7B] h-10 hidden md:block rounded-[9px]  ">
